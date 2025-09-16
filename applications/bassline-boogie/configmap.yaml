@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: bassline-boogie-config
+  namespace: default
+  labels:
+    app: bassline-boogie
+data:
+  # Application configuration
+  APP_NAME: "bassline-boogie"
+  APP_PORT: "80"
+  LOG_LEVEL: "info"
+  
+  # Database configuration (example)
+  DB_HOST: "my-test-cluster.default.svc.cluster.local"
+  DB_PORT: "3306"
+  DB_NAME: "my_application_db"
+  
+  # Feature flags (example)
+  ENABLE_METRICS: "true"
+  ENABLE_TRACING: "false"
+  
+  # External service URLs (example)
+  API_BASE_URL: "https://api.example.com"
+  
+  # Environment specific settings
+  ENVIRONMENT: "production"
